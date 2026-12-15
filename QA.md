@@ -4,6 +4,8 @@
 
 The new title is 4K Image Inference Optimization. The phone link reads “4K Inference” and the introduction identifies MiniMax-H3-Image. Local tests covered the project name at nine widths, the unchanged `#minimax-h3` address, browser title, About link and existing walkthroughs.
 
+GitHub Pages deployed `94ad998` successfully. The same tests passed on the live site. The 1280px and 390px tile map screenshots matched the local versions byte for byte.
+
 ## December 14, 2026 · S47–S50
 
 Recalculated the two batch averages and checked the memory results against the public retests linked in [Content](CONTENT.md). The tile map illustrates the recorded assignment rule. The website does not include the source report or private repository. The GitHub Pages project path responds, while the former root URL returned 404.
