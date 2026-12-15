@@ -22,7 +22,7 @@
     about: 'Jiufu Zhou',
     'chess-analysis': 'Chess Coaching — Jiufu Zhou',
     'fog-of-war': 'Fog of War Chess Engine — Jiufu Zhou',
-    'minimax-h3': 'MiniMax-H3-Image — Jiufu Zhou',
+    'minimax-h3': '4K Image Inference Optimization — Jiufu Zhou',
     research: 'Research — Jiufu Zhou'
   };
   const headingIds = {

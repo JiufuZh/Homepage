@@ -4,7 +4,7 @@ Updated December 14, 2026. The accepted reference is [Yuyao Wang's homepage](htt
 
 ## Structure
 
-About / Projects / Research selects one main section. Projects contains Chess Coaching / Fog of War Chess Engine / MiniMax-H3-Image, with one project visible. `#projects` defaults to Chess Coaching; `#chess-analysis` and `#fog-of-war` remain valid. Preserve browser history, current-page indicators, keyboard focus and the selected page's starting position.
+About / Projects / Research selects one main section. Projects contains Chess Coaching / Fog of War Chess Engine / 4K Image Inference Optimization, with one project visible. The third link shortens to “4K Inference” on phones. `#projects` defaults to Chess Coaching; `#chess-analysis` and `#fog-of-war` remain valid. Preserve browser history, current-page indicators, keyboard focus and the selected page's starting position.
 
 About keeps its portrait, first-person introduction, technical focus, education and contact links. Research presents the Instagram study first and struvite work second, with separate titles, dates/roles, advisers, contributions and links. NCA acceptance and the COMET CV note belong only to the Instagram study. The struvite adviser link is not a publication record. The repeated footer name, email and About link are removed; contact remains available in About.
 

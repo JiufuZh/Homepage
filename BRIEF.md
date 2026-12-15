@@ -10,7 +10,7 @@ Approved public scope: interface demonstrations; technical facts and data scale 
 
 ## December 14 update · S47–S50
 
-Add MiniMax-H3-Image as the third project and link to it from About. Keep Chess Coaching first. The user approved the selected H3 results in [Content](CONTENT.md), explanatory illustrations and public pull request links. Keep the report and private code offline. Preserve the established style, improve spacing and mobile navigation, and correct the canonical URL. Verify keyboard use, desktop and mobile layouts, links and both existing projects before publication. Check the deployed page afterward.
+Add 4K Image Inference Optimization with MiniMax-H3-Image as the third project and link to it from About. Keep Chess Coaching first. The user approved the selected H3 results in [Content](CONTENT.md), explanatory illustrations and public pull request links. Keep the report and private code offline. Preserve the established style, improve spacing and mobile navigation, and correct the canonical URL. Verify keyboard use, desktop and mobile layouts, links and both existing projects before publication. Check the deployed page afterward.
 
 ## Sources and precedence
 

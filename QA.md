@@ -1,5 +1,9 @@
 # Verification
 
+## December 14, 2026 · S51–S52
+
+The new title is 4K Image Inference Optimization. The phone link reads “4K Inference” and the introduction identifies MiniMax-H3-Image. Local tests covered the project name at nine widths, the unchanged `#minimax-h3` address, browser title, About link and existing walkthroughs.
+
 ## December 14, 2026 · S47–S50
 
 Recalculated the two batch averages and checked the memory results against the public retests linked in [Content](CONTENT.md). The tile map illustrates the recorded assignment rule. The website does not include the source report or private repository. The GitHub Pages project path responds, while the former root URL returned 404.
@@ -7,6 +11,8 @@ Recalculated the two batch averages and checked the memory results against the p
 Local Edge checks covered all five views at 320, 390, 560, 561, 760, 761, 900, 1001 and 1280 CSS pixels. No horizontal overflow. Inspected all three H3 topics at representative widths, shortened the phone labels and kept the model name together. A scrolled full-page screenshot misplaced the sticky header. A normal viewport capture and bounding rectangles confirmed its correct position.
 
 Passed chip selection, table contents, hash reload, history, About link, Chess default, keyboard navigation, reduced motion, both chess viewers, focus restoration, all seven recording topics and page-change pausing. H3 controls were at least 44px high. Local links, unique IDs, ARIA references, script syntax and whitespace checks passed. These were browser tests using simulated viewport sizes.
+
+GitHub Pages built [96f98e0](https://github.com/JiufuZh/Homepage/commit/96f98e02609380b67b5bfc52d7fca26109bea844). Its Git tree matched the local release exactly. Repeated the browser checks at the [original site](https://jiufuzh.github.io/Homepage/) and inspected the live H3 tile map and phone results table. All checks passed, including the [direct project link](https://jiufuzh.github.io/Homepage/#minimax-h3).
 
 ## October 22, 2026
 

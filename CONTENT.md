@@ -47,9 +47,9 @@ Five walkthroughs contain 19 steps:
 
 These local runs are separate from historical training. Dataset counts do not describe the fixture. Rendered execution traces and capture tools are not original product UI. The browser demonstration shows one decision, not an autonomous online match. “Browser script” means the integration userscript, not LLM-generated code.
 
-## MiniMax-H3-Image · S47–S48
+## 4K Image Inference Optimization · S47–S48, S51
 
-December 2026 GitCode Ascend competition. Six steps at original precision, 4096 × 4096 PNG, 441 overlapping tiles split 221/220 across two chips. The illustration shows the assignment.
+The title emphasizes the task. The introduction names the model, MiniMax-H3-Image. December 2026 GitCode Ascend competition. Six steps at original precision, 4096 × 4096 PNG, 441 overlapping tiles split 221/220 across two chips. The illustration shows the assignment.
 
 Approved local results after warmup, up to five requests in flight, 15 images per run. Two launches took 335.297 and 335.172 seconds per batch, averaging 22.353 and 22.345 seconds per image. Median request latency was 111.157 and 111.094 seconds. Each run matched all 15 reference RGB and PNG hashes. No competition score.
 

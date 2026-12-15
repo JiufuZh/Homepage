@@ -16,7 +16,7 @@
   <link rel="stylesheet" href="styles.css?v=20261214-h3">
   <script src="recordings.js?v=20261022-walkthroughs" defer></script>
   <script src="main.js?v=20261022-walkthroughs" defer></script>
-  <script src="nav.js?v=20261214-h3" defer></script>
+  <script src="nav.js?v=20261214-inference" defer></script>
   <script src="h3.js?v=20261214-h3" defer></script>
 </head>
 <body>
@@ -49,7 +49,7 @@
         <h2 id="about-title">About me</h2>
         <p>I'm Jiufu, a master's student in Information Management at the <a href="https://www.washington.edu/">University of Washington</a>. During my internship at DeepBrain Technology, I worked on a <a href="#chess-analysis">chess coaching app</a> and a <a href="#fog-of-war">Fog of War chess agent</a>.</p>
         <p>I built React interfaces, integrated Stockfish analysis, trained models in PyTorch and connected the chess agent to the browser.</p>
-        <p>For the GitCode Ascend challenge, I optimized <a href="#minimax-h3"><span class="model-name">MiniMax-H3-Image</span> inference</a> across two chips and submitted two memory improvements to vLLM-Omni.</p>
+        <p>For the GitCode Ascend challenge, I optimized <a href="#minimax-h3">4K image inference</a> across two chips and submitted two memory improvements to vLLM-Omni.</p>
         <p>Earlier, I studied Informatics at the University at Albany, where I developed a codebook and analyzed <a href="#research">417 Instagram posts for a study of health supplement promotion</a>.</p>
         <div class="about-facts">
           <div class="focus">
@@ -78,7 +78,7 @@
     <nav id="projects" class="project-navigation wrap" data-project-navigation aria-label="Projects">
       <a href="#chess-analysis" data-project-nav="chess-analysis">Chess Coaching</a>
       <a href="#fog-of-war" data-project-nav="fog-of-war">Fog of War<span class="project-suffix">&nbsp;Chess Engine</span></a>
-      <a href="#minimax-h3" data-project-nav="minimax-h3">MiniMax-H3<span class="project-suffix">-Image</span></a>
+      <a href="#minimax-h3" data-project-nav="minimax-h3"><span>4K <span class="project-suffix">Image </span>Inference<span class="project-suffix"> Optimization</span></span></a>
     </nav>
 
     <article class="project-page wrap" data-page id="chess-analysis" aria-labelledby="chess-title">
@@ -158,8 +158,8 @@
     <article class="project-page wrap" data-page id="minimax-h3" aria-labelledby="h3-title">
       <div class="project-intro">
         <header class="project-summary">
-          <h2 id="h3-title"><span class="model-name">MiniMax-H3-Image</span> on Ascend</h2>
-          <p>I split 4K inference across two Ascend chips. After warmup, the service averaged one image every 22.35 seconds. All 15 outputs matched the reference in both local runs.</p>
+          <h2 id="h3-title">4K Image Inference Optimization</h2>
+          <p>I split inference for <span class="model-name">MiniMax-H3-Image</span> across two Ascend chips to generate 4096 × 4096 images. After warmup, the service averaged one image every 22.35 seconds. All 15 outputs matched the reference in both local runs.</p>
           <p class="stack">vLLM-Omni, PyTorch, Ascend NPU, HCCL</p>
         </header>
         <div class="project-employment">
@@ -167,7 +167,7 @@
           <p>Model inference optimization<br>December 2026</p>
         </div>
       </div>
-      <section class="recording h3-study" aria-label="MiniMax-H3-Image engineering walkthrough">
+      <section class="recording h3-study" aria-label="4K image inference optimization walkthrough">
         <aside class="recording-rail">
           <h3>Explore the project</h3>
           <div class="recording-switch" role="group" aria-label="Choose an engineering topic" hidden>

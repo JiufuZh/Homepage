@@ -1,10 +1,10 @@
 # Jiufu Zhou
 
-An English portfolio for software engineering and applied AI roles, featuring two DeepBrain Technology internship projects and [4K inference on Ascend](https://jiufuzh.github.io/Homepage/#minimax-h3). [Live site](https://jiufuzh.github.io/Homepage/). Updated December 14, 2026.
+An English portfolio for software engineering and applied AI roles, featuring two DeepBrain Technology internship projects and [4K Image Inference Optimization](https://jiufuzh.github.io/Homepage/#minimax-h3). [Live site](https://jiufuzh.github.io/Homepage/). Updated December 14, 2026.
 
 ## Structure
 
-Top-level navigation is **About / Projects / Research**. Projects contains **Chess Coaching / Fog of War Chess Engine / MiniMax-H3-Image**, with one project visible at a time. `#projects` defaults to Chess Coaching; `#chess-analysis` and `#fog-of-war` remain stable. Hash navigation and browser history are handled by `nav.js`.
+Top-level navigation is **About / Projects / Research**. Projects contains **Chess Coaching / Fog of War Chess Engine / 4K Image Inference Optimization**, with one project visible at a time. `#projects` defaults to Chess Coaching; `#chess-analysis` and `#fog-of-war` remain stable. Hash navigation and browser history are handled by `nav.js`.
 
 About retains the portrait, introduction, education and contact links. Research shows the Instagram study first and struvite work second. Project introductions sit above a topic rail and wide media area, with controls above each capture and engineering notes tied to its current step. At widths up to 1000px, topics appear above the full-width media and additional implementation notes follow it. The introduction stacks at 760px. The repeated footer has been removed.
 
@@ -26,9 +26,9 @@ Open http://127.0.0.1:4173/.
 - `assets/`: portrait and approved demonstration media.
 - [CONTENT.md](CONTENT.md): facts and disclosure limits; [DESIGN.md](DESIGN.md): presentation decisions.
 
-## MiniMax-H3-Image · S47–S50
+## 4K Image Inference Optimization · S47–S52
 
-About and Projects link to `#minimax-h3`. The three topics in `index.html` cover tile assignment, the local benchmark and memory changes. `h3.js` switches topics and filters the SVG diagram by chip. All three sections remain readable without scripts. Only the selected results in [Content](CONTENT.md) are public. Keep the source report offline.
+About and Projects link to `#minimax-h3`. The introduction identifies MiniMax-H3-Image as the model. The three topics in `index.html` cover tile assignment, the local benchmark and memory changes. `h3.js` switches topics and filters the SVG diagram by chip. All three sections remain readable without scripts. Only the selected results in [Content](CONTENT.md) are public. Keep the source report offline.
 
 ## Chess walkthrough coverage
 
