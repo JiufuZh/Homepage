@@ -6,6 +6,8 @@ Checked the first Research title, four authors in order and permalink against th
 
 About and Projects now lead with 4K inference, followed by Chess Coaching and Fog of War. Local tests verified the new Projects default, keyboard focus, history and all three direct links. The three project articles and struvite entry are unchanged.
 
+Pages deployed [c46dc30](https://github.com/JiufuZh/Homepage/commit/c46dc30). Live tests passed. The NCA link opened the correct abstract with Jiufu Zhou listed. Research and 4K screenshots at 390px and 1280px matched local captures.
+
 ## December 14, 2026 · S51–S52
 
 The new title is 4K Image Inference Optimization. The phone link reads “4K Inference” and the introduction identifies MiniMax-H3-Image. Local tests covered the project name at nine widths, the unchanged `#minimax-h3` address, browser title, About link and existing walkthroughs.
