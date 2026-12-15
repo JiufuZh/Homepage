@@ -1,14 +1,12 @@
 # Homepage content
 
-Public facts and wording for [index.html](index.html), reviewed October 22, 2026. Sources: the resume, explicit user clarifications and inspected implementation. Preserve the distinction between demonstrated behavior and implementation notes.
+Public facts and wording for [index.html](index.html), reviewed December 14, 2026. Sources: the resume, explicit user clarifications and inspected implementation. Preserve the distinction between demonstrated behavior and implementation notes.
 
 ## Profile
 
 Jiufu Zhou, Seattle, Washington. [Email](mailto:zjfu2003@gmail.com), [GitHub](https://github.com/JiufuZh).
 
-I'm Jiufu, a master's student in Information Management at the University of Washington. During my internship at DeepBrain Technology, I worked on a chess coaching app and a Fog of War chess agent.
-
-My work covered React interfaces and Stockfish analysis, as well as PyTorch training and the browser script that uses model predictions. Earlier, I studied Informatics at the University at Albany, where I developed a codebook and analyzed 417 Instagram posts for a study of health supplement promotion.
+University of Washington MS student. Connect the two DeepBrain projects, the separate H3 competition entry and the Albany study to their sections.
 
 Technical focus: web applications, applied machine learning and AI-assisted learning tools.
 
@@ -49,11 +47,13 @@ Five walkthroughs contain 19 steps:
 
 These local runs are separate from historical training. Dataset counts do not describe the fixture. Rendered execution traces and capture tools are not original product UI. The browser demonstration shows one decision, not an autonomous online match. “Browser script” means the integration userscript, not LLM-generated code.
 
-## Presentation
+## MiniMax-H3-Image · S47–S48
 
-About / Projects / Research navigation remains; Projects selects Chess Coaching or Fog of War Chess Engine. `#projects` defaults to Chess Coaching; preserve existing deep links. Topic rails, meaningful posters, controls above media and step-specific notes replace the narrow prose/media layout. Play starts at step one; manual navigation selects individual states. The repeated footer is removed. [README.md](README.md) documents controls and responsive behavior.
+December 2026 GitCode Ascend competition. Six steps at original precision, 4096 × 4096 PNG, 441 overlapping tiles split 221/220 across two chips. The illustration shows the assignment.
 
-Seven walkthroughs contain 26 step entries. GIFs use edited snapshot timing, not continuous video or timing measurements. Preserve capture context in the inline notes and enlarged viewer.
+Approved local results after warmup, up to five requests in flight, 15 images per run. Two launches took 335.297 and 335.172 seconds per batch, averaging 22.353 and 22.345 seconds per image. Median request latency was 111.157 and 111.094 seconds. Each run matched all 15 reference RGB and PNG hashes. No competition score.
+
+Separate vLLM-Omni tests measured peak additional allocation. [Assembly](https://github.com/vllm-project/vllm-omni/pull/12317#issuecomment-7724408849) cut the full decode peak by 28.74%. [Direct packing](https://github.com/vllm-project/vllm-omni/pull/12318#issuecomment-7724410998) cut the tile stage peak by 24.89%. These savings apply at different stages. No consistent speedup.
 
 ## Research
 
@@ -75,4 +75,4 @@ Tracked three struvite types dissolving in organic acids and deionized water ove
 
 ## Disclosure
 
-Publish approved demonstrations, resume facts and explicitly supplied research details. Exclude private source, datasets, reports, extra metrics, credentials, phone/address, original resume files and private repository links. No unverified latency, cost, model gains, GRU architecture or rating claims.
+Publish approved demonstrations, profile, research and selected H3 results only. Exclude private source, datasets, reports, unapproved metrics, credentials, phone/address, original resume files and private repository links. No unverified latency, cost, model gains, GRU architecture or rating claims.

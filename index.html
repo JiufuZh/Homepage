@@ -4,19 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#4054ad">
-  <meta name="description" content="Jiufu Zhou, MS student at the University of Washington. Software engineering internship work on Chess Coaching and a Fog of War Chess Engine.">
+  <meta name="description" content="Jiufu Zhou, MS student at the University of Washington. Projects in chess coaching, partial-information chess and 4K image inference on Ascend.">
   <meta property="og:title" content="Jiufu Zhou">
-  <meta property="og:description" content="Software engineering and applied AI. Selected work from my DeepBrain Technology internship.">
+  <meta property="og:description" content="Software engineering and applied AI. Chess software at DeepBrain Technology and 4K image inference on Ascend.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://jiufuzh.github.io/">
-  <link rel="canonical" href="https://jiufuzh.github.io/">
+  <meta property="og:url" content="https://jiufuzh.github.io/Homepage/">
+  <link rel="canonical" href="https://jiufuzh.github.io/Homepage/">
   <title>Jiufu Zhou</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <script>document.documentElement.classList.add('js');</script>
-  <link rel="stylesheet" href="styles.css?v=20261022-walkthroughs">
+  <link rel="stylesheet" href="styles.css?v=20261214-h3">
   <script src="recordings.js?v=20261022-walkthroughs" defer></script>
   <script src="main.js?v=20261022-walkthroughs" defer></script>
-  <script src="nav.js?v=20261021-project-names" defer></script>
+  <script src="nav.js?v=20261214-h3" defer></script>
+  <script src="h3.js?v=20261214-h3" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -47,7 +48,9 @@
       <div class="biography">
         <h2 id="about-title">About me</h2>
         <p>I'm Jiufu, a master's student in Information Management at the <a href="https://www.washington.edu/">University of Washington</a>. During my internship at DeepBrain Technology, I worked on a <a href="#chess-analysis">chess coaching app</a> and a <a href="#fog-of-war">Fog of War chess agent</a>.</p>
-        <p>My work covered React interfaces and Stockfish analysis, as well as PyTorch training and the browser script that uses model predictions. Earlier, I studied Informatics at the University at Albany, where I developed a codebook and analyzed <a href="#research">417 Instagram posts for a study of health supplement promotion</a>.</p>
+        <p>I built React interfaces, integrated Stockfish analysis, trained models in PyTorch and connected the chess agent to the browser.</p>
+        <p>For the GitCode Ascend challenge, I optimized <a href="#minimax-h3"><span class="model-name">MiniMax-H3-Image</span> inference</a> across two chips and submitted two memory improvements to vLLM-Omni.</p>
+        <p>Earlier, I studied Informatics at the University at Albany, where I developed a codebook and analyzed <a href="#research">417 Instagram posts for a study of health supplement promotion</a>.</p>
         <div class="about-facts">
           <div class="focus">
             <h3>Technical focus</h3>
@@ -74,7 +77,8 @@
 
     <nav id="projects" class="project-navigation wrap" data-project-navigation aria-label="Projects">
       <a href="#chess-analysis" data-project-nav="chess-analysis">Chess Coaching</a>
-      <a href="#fog-of-war" data-project-nav="fog-of-war">Fog of War Chess Engine</a>
+      <a href="#fog-of-war" data-project-nav="fog-of-war">Fog of War<span class="project-suffix">&nbsp;Chess Engine</span></a>
+      <a href="#minimax-h3" data-project-nav="minimax-h3">MiniMax-H3<span class="project-suffix">-Image</span></a>
     </nav>
 
     <article class="project-page wrap" data-page id="chess-analysis" aria-labelledby="chess-title">
@@ -148,6 +152,113 @@
             <p>The model acts on a partial board. Hidden pieces and the opponent’s private move history must stay out of its input.</p>
             <details><summary>My contribution</summary><p>Prepared player-visible observations, trained policy-and-value models, contributed to self-play and checkpoint resumption, and connected inference to the browser script.</p></details>
           </div>
+      </section>
+    </article>
+
+    <article class="project-page wrap" data-page id="minimax-h3" aria-labelledby="h3-title">
+      <div class="project-intro">
+        <header class="project-summary">
+          <h2 id="h3-title"><span class="model-name">MiniMax-H3-Image</span> on Ascend</h2>
+          <p>I split 4K inference across two Ascend chips. After warmup, the service averaged one image every 22.35 seconds. All 15 outputs matched the reference in both local runs.</p>
+          <p class="stack">vLLM-Omni, PyTorch, Ascend NPU, HCCL</p>
+        </header>
+        <div class="project-employment">
+          <p>GitCode Ascend Challenge</p>
+          <p>Model inference optimization<br>December 2026</p>
+        </div>
+      </div>
+      <section class="recording h3-study" aria-label="MiniMax-H3-Image engineering walkthrough">
+        <aside class="recording-rail">
+          <h3>Explore the project</h3>
+          <div class="recording-switch" role="group" aria-label="Choose an engineering topic" hidden>
+            <button type="button" aria-controls="tile-split" aria-pressed="true">Tile map</button>
+            <button type="button" aria-controls="local-runs" aria-pressed="false">Test runs</button>
+            <button type="button" aria-controls="decode-memory" aria-pressed="false">Memory</button>
+          </div>
+        </aside>
+        <div class="recording-stage">
+          <section id="tile-split" aria-labelledby="tile-heading">
+            <div class="recording-heading">
+              <h3 id="tile-heading">How two chips decode one image</h3>
+              <p>After six denoising steps at the original precision, the decoder turns the result into 441 overlapping tiles. Each chip takes every other tile, reading across each row.</p>
+            </div>
+            <figure>
+              <div class="tile-layout" data-chip="both">
+                <svg class="tile-map" viewBox="0 0 420 420" role="img" aria-label="A 21 by 21 grid. Chip 0 starts at the top left and handles 221 tiles. Chip 1 handles the other 220.">
+                  <defs>
+                    <pattern id="tile-pair" width="40" height="40" patternUnits="userSpaceOnUse">
+                      <path class="chip-zero" d="M1 1h18v18H1zM21 21h18v18H21z"/>
+                      <path class="chip-one" d="M21 1h18v18H21zM1 21h18v18H1z"/>
+                    </pattern>
+                  </defs>
+                  <rect width="420" height="420" fill="url(#tile-pair)"/>
+                </svg>
+                <div class="tile-key">
+                  <h4>21 × 21 tile map</h4>
+                  <p>Each 256 × 256 tile overlaps its neighbors by 64 pixels. Blending the edges gives one seamless 4096 × 4096 PNG.</p>
+                  <div class="chip-choice" role="group" aria-label="Show tiles by chip" hidden>
+                    <button type="button" aria-pressed="true" data-filter="both">Both chips</button>
+                    <button type="button" aria-pressed="false" data-filter="0">Chip 0</button>
+                    <button type="button" aria-pressed="false" data-filter="1">Chip 1</button>
+                  </div>
+                  <p class="chip-count" role="status">Chip 0 handles 221 tiles and chip 1 handles 220.</p>
+                </div>
+              </div>
+              <figcaption>Illustration of tile assignments. Each square represents one tile, with the overlap omitted.</figcaption>
+            </figure>
+            <div class="recording-note">
+              <h4>Why I copied each tile</h4>
+              <p>I ran eight execution streams per chip. Each stream reuses its output buffer, so the next tile could overwrite the previous one. In my vLLM-Omni patch, I copied each result into its final send slot before reusing the buffer.</p>
+            </div>
+          </section>
+          <section id="local-runs" aria-labelledby="runs-heading">
+            <div class="recording-heading">
+              <h3 id="runs-heading">How long did a request take?</h3>
+              <p>I restarted the service between runs, warmed it up and sent the same 15 prompts with up to five requests in flight. The batch clock started with the first request and stopped when the last PNG arrived.</p>
+            </div>
+            <table class="run-table">
+              <caption>Local 4K benchmark after warmup</caption>
+              <thead><tr><th scope="col">Measurement</th><th scope="col">Run 1</th><th scope="col">Run 2</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Time for 15 images</th><td>335.297 s</td><td>335.172 s</td></tr>
+                <tr><th scope="row">Batch time per image</th><td>22.353 s</td><td>22.345 s</td></tr>
+                <tr><th scope="row">Median request latency</th><td>111.157 s</td><td>111.094 s</td></tr>
+                <tr><th scope="row">Exact matches</th><td>15 / 15</td><td>15 / 15</td></tr>
+              </tbody>
+            </table>
+            <p>Several requests were waiting at once. The service finished an image every 22.35 seconds on average, while a typical request took about 111 seconds from submission to response.</p>
+            <div class="recording-note">
+              <h4>How I checked quality</h4>
+              <p>I compared the hashes of both the decoded RGB pixels and the encoded PNG files with the local reference. They matched for every image in both runs. These are local checks. The competition score depends on a separate evaluation.</p>
+            </div>
+          </section>
+          <section id="decode-memory" aria-labelledby="memory-heading">
+            <div class="recording-heading">
+              <h3 id="memory-heading">Where the decoder used extra memory</h3>
+              <p>I submitted two changes to vLLM-Omni. I tested each separately with the original decoder weights and two synthetic inputs on the same pair of Ascend chips.</p>
+            </div>
+            <figure class="memory-figure">
+              <h4>Full decode · 28.74% lower peak</h4>
+              <p><a href="https://github.com/vllm-project/vllm-omni/pull/12317#issuecomment-7724408849">PR #12317</a> releases the tile grids as soon as the decoder finishes reading them.</p>
+              <div class="memory-row">Before <meter min="0" max="1700" value="1623.01" aria-label="Full decode before, MiB"></meter> 1,623.01 MiB</div>
+              <div class="memory-row improved">After <meter min="0" max="1700" value="1156.51" aria-label="Full decode after, MiB"></meter> 1,156.51 MiB</div>
+              <h4>Tile processing and exchange · 24.89% lower peak</h4>
+              <p><a href="https://github.com/vllm-project/vllm-omni/pull/12318#issuecomment-7724410998">PR #12318</a> writes tiles directly into the send buffer, avoiding a second set of copies.</p>
+              <div class="memory-row">Before <meter min="0" max="1700" value="663.31" aria-label="Tile stage before, MiB"></meter> 663.31 MiB</div>
+              <div class="memory-row improved">After <meter min="0" max="1700" value="498.20" aria-label="Tile stage after, MiB"></meter> 498.20 MiB</div>
+              <figcaption>Peak memory allocated above each stage’s starting level, taking the higher reading across the two chips.</figcaption>
+            </figure>
+            <div class="recording-note">
+              <h4>Why the savings differ</h4>
+              <p>The peaks occur at different times. With both patches, full decode still peaked at 1,156.51 MiB above its starting level. Outputs matched bit for bit, and decode time showed no consistent improvement.</p>
+            </div>
+          </section>
+        </div>
+        <aside class="project-more">
+          <h3>vLLM-Omni contributions</h3>
+          <a href="https://github.com/vllm-project/vllm-omni/pull/12317">Tile assembly #12317</a>
+          <a href="https://github.com/vllm-project/vllm-omni/pull/12318">Direct packing #12318</a>
+        </aside>
       </section>
     </article>
 

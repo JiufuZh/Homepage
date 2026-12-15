@@ -6,7 +6,11 @@ An English portfolio for Software Engineer / Applied AI interviewers. Keep the v
 
 Show ownership, engineering decisions and evidence. Use real Chess captures and, where reproducible, real FOW training/browser-bridge captures with their local demonstration conditions stated. Support desktop and mobile, keyboard navigation and reduced motion. Do not fabricate outcomes, latency, users, model performance or completed research presentations.
 
-Approved public scope: interface demonstrations; technical facts and data scale disclosed in the resume; explicitly supplied research details. Keep private repository source, internal reports, extra experiment metrics and research notes out of the website and public Git history. Publish to GitHub as originally requested, using the proposed default: a public `JiufuZh.github.io` site with the supplied portrait and contact email, without the original resume or phone number. No alternative publication preference was supplied.
+Approved public scope: interface demonstrations; technical facts and data scale disclosed in the resume; explicitly supplied research details. Keep private repository source, internal reports, extra experiment metrics and research notes out of the website and public Git history. Publish to GitHub as originally requested, using the proposed default: the [public Pages site](https://jiufuzh.github.io/Homepage/) with the supplied portrait and contact email, without the original resume or phone number. No alternative publication preference was supplied.
+
+## December 14 update · S47–S50
+
+Add MiniMax-H3-Image as the third project and link to it from About. Keep Chess Coaching first. The user approved the selected H3 results in [Content](CONTENT.md), explanatory illustrations and public pull request links. Keep the report and private code offline. Preserve the established style, improve spacing and mobile navigation, and correct the canonical URL. Verify keyboard use, desktop and mobile layouts, links and both existing projects before publication. Check the deployed page afterward.
 
 ## Sources and precedence
 

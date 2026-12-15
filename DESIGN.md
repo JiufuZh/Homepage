@@ -1,14 +1,14 @@
 # Homepage design
 
-Updated October 22, 2026. The accepted reference is [Yuyao Wang's homepage](https://kristoff-starling.github.io/): indigo navigation, a profile column beside biography and education, and restrained academic typography. Preserve the established About, Research and navigation identity. The current project revision makes actual work easier to inspect; it does not introduce a new visual theme.
+Updated December 14, 2026. The accepted reference is [Yuyao Wang's homepage](https://kristoff-starling.github.io/): indigo navigation, a profile column beside biography and education, and restrained academic typography. Preserve the established About, Research and navigation identity. The H3 walkthrough uses this same visual language.
 
 ## Structure
 
-About / Projects / Research selects one main section. Projects contains Chess Coaching / Fog of War Chess Engine, with one project visible. `#projects` defaults to Chess Coaching; `#chess-analysis` and `#fog-of-war` remain valid. Preserve browser history, current-page indicators, keyboard focus and the selected page's starting position.
+About / Projects / Research selects one main section. Projects contains Chess Coaching / Fog of War Chess Engine / MiniMax-H3-Image, with one project visible. `#projects` defaults to Chess Coaching; `#chess-analysis` and `#fog-of-war` remain valid. Preserve browser history, current-page indicators, keyboard focus and the selected page's starting position.
 
 About keeps its portrait, first-person introduction, technical focus, education and contact links. Research presents the Instagram study first and struvite work second, with separate titles, dates/roles, advisers, contributions and links. NCA acceptance and the COMET CV note belong only to the Instagram study. The struvite adviser link is not a publication record. The repeated footer name, email and About link are removed; contact remains available in About.
 
-## Projects
+## Chess projects
 
 Place a readable title and concrete contribution paragraph above the walkthrough, with internship context alongside the introduction. Keep technology names subordinate. The contribution should explain what Jiufu worked on without implying sole ownership of either company project.
 
@@ -17,6 +17,13 @@ Below it, a 185px topic rail sits beside the wide media area. Topic buttons use 
 At widths up to 1000px, the rail becomes wrapping topic buttons above full-width media; broader implementation notes move below it. Step-note headings stack above their text. At 760px, the project introduction also stacks. Preserve original media aspect ratios and offer enlargement instead of hiding details through cropping.
 
 Chess's “More in the app” uses compact disclosure sections for source-verified capabilities outside the available recordings: responsive analysis, saved reviews, adaptable coaching, custom positions and practice history. Its visible coverage note must remain. FOW's rail states the partial-observation constraint and provides a contribution disclosure. Essential ownership stays visible in the project introduction.
+
+## H3 walkthrough · S47–S48
+
+Use the same left-aligned introduction and topic rail as the chess pages. The main illustration maps all 441 tiles to the two chips. Let readers isolate either chip, inspect two benchmark runs and compare peak memory for each patch. Keep numbers in HTML so they reflow and remain available to screen readers. A screenshot player would suggest recorded footage, so these illustrated topics use direct controls. Keep all three project links visible on phones.
+
+Desktop   [topics] [tile map | chip controls and explanation]
+Phone     [topics] / [tile map] / [chip controls and explanation]
 
 ## Evidence and coverage
 

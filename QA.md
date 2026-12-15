@@ -1,4 +1,14 @@
-# Verification — October 22, 2026
+# Verification
+
+## December 14, 2026 · S47–S50
+
+Recalculated the two batch averages and checked the memory results against the public retests linked in [Content](CONTENT.md). The tile map illustrates the recorded assignment rule. The website does not include the source report or private repository. The GitHub Pages project path responds, while the former root URL returned 404.
+
+Local Edge checks covered all five views at 320, 390, 560, 561, 760, 761, 900, 1001 and 1280 CSS pixels. No horizontal overflow. Inspected all three H3 topics at representative widths, shortened the phone labels and kept the model name together. A scrolled full-page screenshot misplaced the sticky header. A normal viewport capture and bounding rectangles confirmed its correct position.
+
+Passed chip selection, table contents, hash reload, history, About link, Chess default, keyboard navigation, reduced motion, both chess viewers, focus restoration, all seven recording topics and page-change pausing. H3 controls were at least 44px high. Local links, unique IDs, ARIA references, script syntax and whitespace checks passed. These were browser tests using simulated viewport sizes.
+
+## October 22, 2026
 
 This pass expands the project walkthroughs. Earlier checks are in [QA-HISTORY.md](QA-HISTORY.md).
 

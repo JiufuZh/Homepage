@@ -253,3 +253,70 @@ h2 { font-size: 34px; letter-spacing: -.6px; }
   .recording-controls [data-play] { min-width: 90px; }
   .recording-chapters { gap: 3px 5px; }
 }
+
+/* H3 shares the recording layout but uses inspectable figures. */
+.model-name { white-space: nowrap; }
+.project-summary h2, .recording-heading h3 { text-wrap: balance; }
+.project-summary > p, .tile-key p { text-wrap: pretty; }
+.h3-study [hidden] { display: none; }
+.h3-study .project-more a { display: flex; align-items: center; min-height: 44px; font: 15px/1.4 var(--sans); }
+.h3-study .project-more a + a { border-top: 1px solid var(--line); }
+.h3-study .recording-stage section:has(+ section:not([hidden])) { margin-bottom: 36px; }
+.h3-study .recording-heading { min-height: 0; margin-bottom: 18px; }
+.h3-study .recording-heading p, .h3-study section > p, .memory-figure p, .tile-key p { font: 17px/1.55 var(--serif); max-width: 76ch; }
+.h3-study h4 { font: 600 16px/1.45 var(--sans); }
+.h3-study figcaption { min-height: 0; color: var(--muted); font: 14px/1.55 var(--sans); padding-top: 12px; max-width: none; }
+.tile-layout { display: grid; grid-template-columns: minmax(190px, 34%) 1fr; align-items: center; gap: 7%; padding: 24px 6%; background: #f6f7f9; border-block: 1px solid var(--line); }
+.tile-map { width: 100%; display: block; }
+.chip-zero { fill: var(--link); }
+.chip-one { fill: #9caddf; }
+[data-chip="0"] .chip-one, [data-chip="1"] .chip-zero { fill: #e4e7ef; }
+[data-chip="1"] .chip-one { fill: var(--link); }
+.tile-key p { margin-top: 8px; }
+.tile-key .chip-count { font: 14px/1.5 var(--sans); min-height: 3em; }
+.chip-choice { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
+.chip-choice button { background: white; color: var(--link); font: 15px/1.4 var(--sans); border: 1px solid #cbd1dd; border-radius: 3px; min-height: 44px; padding: 8px 14px; }
+.chip-choice button:hover { border-color: var(--link); }
+.chip-choice button[aria-pressed="true"] { background: var(--link); border-color: var(--link); color: white; }
+.run-table { border-collapse: collapse; width: 100%; margin-block: 20px; font: 16px/1.5 var(--sans); font-variant-numeric: tabular-nums; }
+.run-table caption { font-weight: 600; margin-bottom: 10px; text-align: left; }
+.run-table th, .run-table td { border-bottom: 1px solid var(--line); padding: 12px 15px; text-align: right; }
+.run-table th:first-child { text-align: left; }
+.run-table tbody th { font-weight: normal; }
+.run-table thead { background: var(--selection); }
+.memory-figure { border-top: 1px solid var(--line); padding-top: 18px; }
+.memory-figure p { margin: 4px 0 10px; }
+.memory-figure a { text-decoration: underline; text-underline-offset: .16em; }
+.memory-row { display: grid; grid-template-columns: 52px 1fr 104px; align-items: center; gap: 10px; font: 15px/2 var(--sans); font-variant-numeric: tabular-nums; text-align: right; }
+.memory-row + h4 { margin-top: 24px; }
+.memory-row meter { width: 100%; height: 16px; border: none; background: transparent; --bar: #8792a9; }
+.memory-row.improved meter { --bar: var(--link); }
+.memory-row meter::-webkit-meter-bar { height: 12px; background: #f1f3f8; border: none; border-radius: 0; }
+.memory-row meter::-webkit-meter-optimum-value { background: var(--bar); }
+.memory-row meter::-moz-meter-bar { background: var(--bar); }
+
+@media (max-width: 760px) {
+  .project-navigation { gap: 14px; justify-content: space-between; padding-top: 6px; }
+  .project-page { padding-top: 21px; }
+  .tile-layout { grid-template-columns: 1fr; gap: 18px; padding: 18px; }
+  .tile-map { max-width: 235px; margin-inline: auto; }
+  .chip-choice button { flex: 1 0 auto; padding-inline: 9px; }
+  .run-table { font-size: 14px; }
+  .run-table th, .run-table td { padding: 10px 6px; }
+  .run-table td { white-space: nowrap; }
+}
+@media (max-width: 560px) {
+  .project-suffix { display: none; }
+  .project-navigation { gap: 4px; font-size: 14px; }
+  .project-navigation a { text-align: center; padding-inline: 2px; }
+  .h3-study .recording-switch:not([hidden]) { display: grid; grid-template-columns: repeat(3, 1fr); }
+  .h3-study .recording-switch button { text-align: center; padding: 8px 4px; font-size: 14px; text-wrap: balance; }
+  .about-section { padding-top: 25px; gap: 25px; }
+  .memory-row { grid-template-columns: 44px 1fr 90px; gap: 6px; font-size: 13px; }
+}
+@media (max-width: 360px) {
+  #h3-title { font-size: 26px; }
+  .project-navigation, .run-table { font-size: 13px; }
+  .run-table th, .run-table td { padding-inline: 3px; }
+  .chip-choice button { font-size: 14px; padding-inline: 6px; }
+}

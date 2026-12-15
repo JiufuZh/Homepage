@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const pageIds = ['about', 'chess-analysis', 'fog-of-war', 'research'];
+  const pageIds = ['about', 'chess-analysis', 'fog-of-war', 'minimax-h3', 'research'];
   const pages = pageIds.map(id => document.getElementById(id)).filter(page => page?.matches('[data-page]'));
   const byId = new Map(pages.map(page => [page.id, page]));
   if (!byId.has('about')) return;
@@ -9,7 +9,7 @@
   const links = [...document.querySelectorAll('[data-nav]')];
   const projectLinks = [...document.querySelectorAll('[data-project-nav]')];
   const projectNavigation = document.querySelector('[data-project-navigation]');
-  const projectIds = new Set(['chess-analysis', 'fog-of-war']);
+  const projectIds = new Set(projectLinks.map(link => link.dataset.projectNav));
   const aliases = {
     projects: 'chess-analysis',
     experience: 'chess-analysis',
@@ -22,12 +22,14 @@
     about: 'Jiufu Zhou',
     'chess-analysis': 'Chess Coaching — Jiufu Zhou',
     'fog-of-war': 'Fog of War Chess Engine — Jiufu Zhou',
+    'minimax-h3': 'MiniMax-H3-Image — Jiufu Zhou',
     research: 'Research — Jiufu Zhou'
   };
   const headingIds = {
     about: 'about-title',
     'chess-analysis': 'chess-title',
     'fog-of-war': 'fow-title',
+    'minimax-h3': 'h3-title',
     research: 'research-title'
   };
   let activePage = null;
