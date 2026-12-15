@@ -4,7 +4,7 @@ An English portfolio for software engineering and applied AI roles, featuring tw
 
 ## Structure
 
-Top-level navigation is **About / Projects / Research**. Projects contains **Chess Coaching / Fog of War Chess Engine / 4K Image Inference Optimization**, with one project visible at a time. `#projects` defaults to Chess Coaching; `#chess-analysis` and `#fog-of-war` remain stable. Hash navigation and browser history are handled by `nav.js`.
+Top-level navigation is **About / Projects / Research**. Projects contains **4K Image Inference Optimization / Chess Coaching / Fog of War Chess Engine**, with one project visible at a time. `#projects` opens the first project, `#minimax-h3`. The links to `#chess-analysis` and `#fog-of-war` remain stable. Hash navigation and browser history are handled by `nav.js`.
 
 About retains the portrait, introduction, education and contact links. Research shows the Instagram study first and struvite work second. Project introductions sit above a topic rail and wide media area, with controls above each capture and engineering notes tied to its current step. At widths up to 1000px, topics appear above the full-width media and additional implementation notes follow it. The introduction stacks at 760px. The repeated footer has been removed.
 
@@ -58,6 +58,6 @@ GIFs and players use edited snapshot timing, not continuous video or execution-s
 
 ## Research and publication
 
-Research facts, advisers and dates remain in [CONTENT.md](CONTENT.md). The Instagram study's 0.95–1.00 reliability has no specified coefficient type; exploratory associations do not establish significance or causation. Its November 2026 NCA status is accepted for presentation. The general conference link is not an abstract, and the adviser's February CV lists related work as a COMET submission. The struvite entry has no verified resulting publication or authorship.
+Research facts, advisers and dates remain in [CONTENT.md](CONTENT.md). The Instagram study's 0.95–1.00 reliability has no specified coefficient type; exploratory associations do not establish significance or causation. The first entry links directly to the NCA conference abstract and follows the program’s author order. The struvite entry has no verified resulting publication or authorship.
 
 Keep private source, datasets, unapproved metrics, credentials, original resume files and research notes out of Git. Ignore `.research/`, `.qa/`, environment files and dependencies. GitHub Pages serves `main` from the repository root with `.nojekyll`; no external fonts, analytics or paid service are required. Verification belongs in [QA.md](QA.md), progress in [LOGBOOK.md](LOGBOOK.md).

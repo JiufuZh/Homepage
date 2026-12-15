@@ -61,11 +61,13 @@ Show the Instagram study first and struvite second, with independent advisers, d
 
 ### Health supplement promotion
 
-University at Albany, SUNY, August 2024–May 2025. **Transparency and message processing in health supplement promotion on Instagram** is the resume project title, not a verified NCA abstract title.
+**Unlabeled Influence: Transparency and Message Processing in Health Supplement Promotion on Instagram**
+
+Alexandra Stankus, Archana Krishnan, Xuewei Zhang, and Jiufu Zhou, in [official NCA program order](https://www.xcdsystem.com/nca/program/t7NPXli/index.cfm?pgid=3035&sid=56249&abid=188409). The 112th NCA Annual Convention listed this abstract for the Health Communication Division’s Research in Progress Roundtable on November 19, 2026, in New Orleans. The listing establishes authorship and scheduling. It does not establish who presented or whether a journal published the study.
+
+University at Albany, SUNY, August 2024–May 2025. Advised by [Prof. Archana Krishnan](https://www.albany.edu/communication/faculty/archana-krishnan) and PhD candidate Alexandra Stankus.
 
 Designed and refined a codebook for **417 Instagram posts** promoting branded health supplements: sponsorship disclosure, influencer type, product category and Elaboration Likelihood Model (ELM) message-processing routes. Multi-stage analysis achieved intercoder reliability of **0.95–1.00** and showed missing sponsorship labels and heavy peripheral-route persuasion among influencers in the sample. Statistical analysis and exploratory Python work examined associations among influencer characteristics, disclosure transparency and processing strategies. Do not infer coefficient type, significance or causality.
-
-Advised by [Prof. Archana Krishnan](https://www.albany.edu/communication/faculty/archana-krishnan) and PhD candidate Alex R. Stankus. A co-authored extended abstract was accepted for presentation at the [112th NCA Annual Convention](https://www.natcom.org/nca-112th-annual-convention/), November 2026; not already presented/published. The [February 2026 adviser CV, page 12](https://www.albany.edu/sites/default/files/resumes/Archana%20Krishnan_CV%20%28Feb%202026%29.pdf#page=12) lists related “Unlabeled influence” work as a COMET submission. Neither link verifies an exact NCA abstract.
 
 ### Struvite nutrient release
 

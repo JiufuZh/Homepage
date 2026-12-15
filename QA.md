@@ -1,5 +1,11 @@
 # Verification
 
+## December 14, 2026 · S53–S54
+
+Checked the first Research title, four authors in order and permalink against the [NCA entry](https://www.xcdsystem.com/nca/program/t7NPXli/index.cfm?pgid=3035&sid=56249&abid=188409). The research dates and conference date are distinct. Checked layouts from 320 to 1280px.
+
+About and Projects now lead with 4K inference, followed by Chess Coaching and Fog of War. Local tests verified the new Projects default, keyboard focus, history and all three direct links. The three project articles and struvite entry are unchanged.
+
 ## December 14, 2026 · S51–S52
 
 The new title is 4K Image Inference Optimization. The phone link reads “4K Inference” and the introduction identifies MiniMax-H3-Image. Local tests covered the project name at nine widths, the unchanged `#minimax-h3` address, browser title, About link and existing walkthroughs.

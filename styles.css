@@ -141,13 +141,10 @@ h2 { font-size: 34px; letter-spacing: -.6px; }
 .research-copy .research-advisers { font: 14px/1.7 var(--sans); }
 .research-methods { margin: 20px 0 0; padding-left: 21px; font-size: 18px; }
 .research-methods li + li { margin-top: 12px; }
-.research-methods + p { margin-top: 20px; }
-.research-copy .research-status { font-size: 16px; color: var(--muted); }
-.research-advisers { font: 14px/1.7 var(--sans); margin-top: 20px; }
-.research-links { display: flex; flex-wrap: wrap; gap: 12px 25px; margin-top: 25px; font: 14px/1.6 var(--sans); }
-.research-links a { text-decoration: underline; text-underline-offset: 4px; }
-.research-copy .source-note { font: 13px/1.6 var(--sans); color: var(--muted); margin-top: 15px; max-width: 70ch; }
-.research-status strong { font-weight: normal; color: var(--ink); }
+.research-copy .research-authors { font: 17px/1.55 var(--serif); }
+.research-authors strong, .research-venue time { white-space: nowrap; }
+.research-copy .research-venue { margin-top: 8px; color: var(--muted); font: 15px/1.7 var(--sans); }
+.research-venue a { display: inline-block; padding-block: 4px; }
 .demo-dialog { border: 0; border-radius: 6px; padding: 0; width: min(1280px, 96vw); max-height: 94dvh; color: var(--ink); background: white; box-shadow: 0 20px 100px #0005; }
 .demo-dialog::backdrop { background: #1d2440d9; }
 .dialog-heading { display: flex; align-items: center; justify-content: space-between; padding: 15px 20px; gap: 20px; position: sticky; top: 0; z-index: 1; background: white; }

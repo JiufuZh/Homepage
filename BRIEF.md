@@ -2,7 +2,7 @@
 
 ## Confirmed
 
-An English portfolio for Software Engineer / Applied AI interviewers. Keep the visual style distinctive and restrained. Make the DeepBrain Technology SDE internship and its two chess projects the core story. Both projects belong to the internship (user clarification overrides ambiguous wording in the original request).
+An English portfolio for Software Engineer / Applied AI interviewers. Keep the visual style distinctive and restrained. Lead with the newest project, followed by the two chess projects from the DeepBrain Technology SDE internship.
 
 Show ownership, engineering decisions and evidence. Use real Chess captures and, where reproducible, real FOW training/browser-bridge captures with their local demonstration conditions stated. Support desktop and mobile, keyboard navigation and reduced motion. Do not fabricate outcomes, latency, users, model performance or completed research presentations.
 
@@ -10,15 +10,15 @@ Approved public scope: interface demonstrations; technical facts and data scale 
 
 ## December 14 update · S47–S50
 
-Add 4K Image Inference Optimization with MiniMax-H3-Image as the third project and link to it from About. Keep Chess Coaching first. The user approved the selected H3 results in [Content](CONTENT.md), explanatory illustrations and public pull request links. Keep the report and private code offline. Preserve the established style, improve spacing and mobile navigation, and correct the canonical URL. Verify keyboard use, desktop and mobile layouts, links and both existing projects before publication. Check the deployed page afterward.
+Show 4K Image Inference Optimization first in Projects and About. Follow it with Chess Coaching and Fog of War Chess Engine. The user approved the selected H3 results in [Content](CONTENT.md), explanatory illustrations and public pull request links. Keep the report and private code offline. Preserve the established style, improve spacing and mobile navigation, and correct the canonical URL. Verify keyboard use, desktop and mobile layouts, links and both existing projects before publication. Check the deployed page afterward.
 
 ## Sources and precedence
 
-User clarification is authoritative for attribution and disclosure. The supplied resume establishes employment, education and personal claims; the later user description adds the struvite Research Aide work. Inspected code verifies workflow details; private evidence stays in ignored `.research/`. NCA work is accepted for November 2026 presentation, not already presented. FOW's reported rating is not standard chess Elo and will not be used as a headline metric.
+User clarification is authoritative for attribution and disclosure. The supplied resume establishes employment, education and personal claims; the later user description adds the struvite Research Aide work. Inspected code verifies workflow details; private evidence stays in ignored `.research/`. Use the official NCA program for the Instagram abstract’s title, author order and link. Avoid claims about who presented or journal publication. FOW's reported rating is not standard chess Elo and will not be used as a headline metric.
 
 ## Acceptance
 
-The page is entirely English; internships precede case studies; both projects have accurate contributions and meaningful visuals. Every visible control works. Media must state capture context; an illustration must never be called a recording. Actual FOW clips must identify local test data/boards and never imply a full historical training run. No phone/address, private source files or extra internal results appear publicly. Publication is complete only when the remote commit and live URL are verified.
+The page is entirely English; all three projects have accurate contributions and meaningful visuals. Every visible control works. Media must state capture context; an illustration must never be called a recording. Actual FOW clips must identify local test data/boards and never imply a full historical training run. No phone/address, private source files or extra internal results appear publicly. Publication is complete only when the remote commit and live URL are verified.
 
 ## October 17 reference-led revision
 
@@ -32,7 +32,7 @@ The user finds the project area too template-like and explicitly requests real F
 
 ## October 21 navigation revision
 
-Use top-level About / Projects / Research navigation. Projects contains secondary Chess Coaching / Fog of War Chess Engine links and shows one project at a time. `#projects` defaults to Chess Coaching; existing `#chess-analysis` and `#fog-of-war` deep links remain valid. Each project keeps its desktop layout, with contribution/context beside its recording; widths of 1000px or less stack introduction, media, then notes. Preserve existing media controls, stop hidden playback, support browser history and indicate the active section and project. Keep verified research links, distinguishing an exact abstract/paper from general conference or supervisor pages. The user requested this directly, so no new interview is needed.
+Use top-level About / Projects / Research navigation. Projects shows one project at a time. The first project link sets the default for `#projects`. Existing `#chess-analysis` and `#fog-of-war` deep links remain valid. Each project keeps its desktop layout, with contribution/context beside its recording; widths of 1000px or less stack introduction, media, then notes. Preserve existing media controls, stop hidden playback, support browser history and indicate the active section and project. Keep verified research links, distinguishing an exact abstract/paper from general conference or supervisor pages. The user requested this directly, so no new interview is needed.
 
 ## October 21 research addition
 

@@ -1,6 +1,6 @@
 # Homepage logbook
 
-52/52 complete. S52 published and verified. No blockers or pending steps.
+53/54 complete. Current S54, verify the deployment. No blockers. Next check the live navigation and NCA link.
 
 | Slice | Goal | Status | Verification | Output |
 |---|---|---|---|---|
@@ -11,6 +11,8 @@
 | S50 | Publish to Pages | 已完成 | 96f98e0 matches the reviewed tree. Live checks passed | [H3](https://jiufuzh.github.io/Homepage/#minimax-h3) |
 | S51 | Name the project after the engineering task | 已完成 | Desktop and mobile labels, tab title and old URL passed | [Homepage](index.html) |
 | S52 | Use authenticated Git to publish | 已完成 | Direct push and Pages deployment succeeded. Live checks passed | [QA](QA.md) |
+| S53 | Update the first Research entry | 已完成 | Official title, byline and link verified at four widths | [Research](index.html#research) |
+| S54 | Lead with 4K inference | 待验证 | Local navigation and deep links passed. Live check pending | [Navigation](nav.js) |
 
 2026-12-14 — Started S47 after approval to add the third project, publish selected results and refine the layout. Keep the full report and private code out of the repository.
 

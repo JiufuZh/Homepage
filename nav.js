@@ -1,8 +1,7 @@
 (() => {
   'use strict';
 
-  const pageIds = ['about', 'chess-analysis', 'fog-of-war', 'minimax-h3', 'research'];
-  const pages = pageIds.map(id => document.getElementById(id)).filter(page => page?.matches('[data-page]'));
+  const pages = [...document.querySelectorAll('[data-page]')];
   const byId = new Map(pages.map(page => [page.id, page]));
   if (!byId.has('about')) return;
 
@@ -11,7 +10,7 @@
   const projectNavigation = document.querySelector('[data-project-navigation]');
   const projectIds = new Set(projectLinks.map(link => link.dataset.projectNav));
   const aliases = {
-    projects: 'chess-analysis',
+    projects: projectLinks[0].dataset.projectNav,
     experience: 'chess-analysis',
     work: 'chess-analysis',
     'chess-engineering': 'chess-analysis',
